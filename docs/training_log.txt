@@ -1,0 +1,35 @@
+Prim training log
+==================
+corpus: corpus/prim_corpus.txt (28,638 characters, 15,149 tokens)
+tokenizer: byte-level BPE trained from scratch, vocab 384 (128 merges)
+split: 14,391 train tokens / 758 validation tokens
+model: PrimLM vocab=384 context=128 d_model=64 layers=4 heads=4 d_ff=192 dropout=0 (198,784 parameters)
+optimizer: AdamW lr=0.003 betas=(0.9, 0.95) weight_decay=0.02 grad_clip=1
+schedule: 100 warmup steps, cosine decay to 0.1 x lr; batch=16, steps=1800, seed=1337
+runtime: CPU, NumPy 2.5.5, Python 3.12.3
+
+step    1 | train 5.9579 | lr 0.000030 |    0.2s
+step  100 | train 4.6598 | val 3.8790 | lr 0.003000 |   12.9s |  12.9s since last
+step  200 | train 3.1429 | val 3.4745 | lr 0.002977 |   26.6s |  13.7s since last
+step  300 | train 2.7809 | val 3.4827 | lr 0.002909 |   40.8s |  14.2s since last
+step  400 | train 2.4266 | val 3.6109 | lr 0.002798 |   54.9s |  14.1s since last
+step  500 | train 2.0138 | val 3.7901 | lr 0.002648 |   68.6s |  13.8s since last
+step  600 | train 1.5807 | val 4.1683 | lr 0.002464 |   82.2s |  13.6s since last
+step  700 | train 1.1798 | val 4.7289 | lr 0.002252 |   95.9s |  13.6s since last
+step  800 | train 0.8051 | val 5.2521 | lr 0.002019 |  109.2s |  13.3s since last
+step  900 | train 0.5770 | val 5.6846 | lr 0.001775 |  123.4s |  14.2s since last
+step 1000 | train 0.4401 | val 6.1593 | lr 0.001525 |  135.6s |  12.2s since last
+step 1100 | train 0.3471 | val 6.3590 | lr 0.001281 |  148.2s |  12.5s since last
+step 1200 | train 0.2891 | val 6.5178 | lr 0.001048 |  161.1s |  12.9s since last
+step 1300 | train 0.2458 | val 6.7308 | lr 0.000836 |  173.9s |  12.8s since last
+step 1400 | train 0.2115 | val 6.9486 | lr 0.000652 |  186.5s |  12.6s since last
+step 1500 | train 0.1907 | val 7.0366 | lr 0.000502 |  198.5s |  11.9s since last
+step 1600 | train 0.1770 | val 7.1146 | lr 0.000391 |  211.2s |  12.7s since last
+step 1700 | train 0.1648 | val 7.1974 | lr 0.000323 |  223.8s |  12.6s since last
+step 1800 | train 0.1547 | val 7.2415 | lr 0.000300 |  239.5s |  15.8s since last
+
+final train loss: 0.1547 (mean over the last reporting interval)
+final val loss: 7.2415
+best val loss: 3.4745 at step 200
+checkpoint: checkpoints/prim_small.npz (0.72 MB, saved at step 1800)
+total time: 240.4s

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tooling and OS files
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Generated checkpoints (rebuilt by `python train.py`).
+checkpoints/
+*.tmp
+
+# Local run files
+/.train_run.log
+/.demo.log
+/.demo.pid
+/.demo_page.html

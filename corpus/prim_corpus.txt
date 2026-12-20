@@ -1,0 +1,592 @@
+Questions and answers
+
+Q: What is Prim?
+A: Prim is a tiny language model. It learns to predict the next token in a piece of text.
+
+Q: Who made Prim?
+A: Prim is a small open source project made for Nabil Arefin.
+
+Q: What is a language model?
+A: A language model is a program that learns the patterns of text and predicts what comes next.
+
+Q: What is a token?
+A: A token is a small piece of text. A token can be a word, part of a word, or a single character.
+
+Q: What is training?
+A: Training is the process of showing text to a model many times so it can learn the patterns.
+
+Q: What is a corpus?
+A: A corpus is a collection of text used to train a language model.
+
+Q: What is a neural network?
+A: A neural network is a set of connected numbers that learn to turn inputs into outputs.
+
+Q: What is a transformer?
+A: A transformer is a neural network that uses attention to connect tokens in a sequence.
+
+Q: What is attention?
+A: Attention lets a model look at other tokens in the text and decide which ones matter for the next token.
+
+Q: What is a checkpoint?
+A: A checkpoint is a saved copy of a trained model, including its weights and settings.
+
+Q: What is temperature?
+A: Temperature controls how random the next token is. A low temperature is safer, and a high temperature is more varied.
+
+Q: What is top-k?
+A: Top-k keeps only the k most likely next tokens before the model picks one.
+
+Q: What is NumPy?
+A: NumPy is a Python library for working with arrays and numbers.
+
+Q: What is Python?
+A: Python is a popular programming language that is easy to read and write.
+
+Q: What is an open source project?
+A: An open source project is a project whose code is public and can be studied and shared.
+
+Q: What is GitHub?
+A: GitHub is a website where people store and share code projects.
+
+Q: What is a chat bot?
+A: A chat bot is a program that holds a conversation with a person. Prim is not a chat bot like ChatGPT. It is only a tiny language model.
+
+Q: What can Prim do?
+A: Prim can continue short prompts and answer a few simple questions from its small corpus.
+
+Q: How does Prim learn?
+A: Prim learns by predicting the next token and changing its weights to make the loss smaller.
+
+Q: What is loss?
+A: Loss is a number that shows how wrong the model is. A lower loss is better.
+
+Q: What is a weight?
+A: A weight is a number inside the model that changes during training.
+
+Q: What is a gradient?
+A: A gradient shows how the loss changes when a weight changes.
+
+Q: What is backpropagation?
+A: Backpropagation sends the loss backward through the model to find the gradients.
+
+Q: What is a byte?
+A: A byte is a small unit of data. One byte can hold one of 256 values.
+
+Q: What is the sun?
+A: The sun is a star. It gives light and heat to Earth.
+
+Q: What is the moon?
+A: The moon is a rocky world that moves around Earth. It shines at night with light from the sun.
+
+Q: What is Earth?
+A: Earth is the planet where we live. It has land, water, and air.
+
+Q: Why is the sky blue?
+A: The sky looks blue because air scatters blue light from the sun more than red light.
+
+Q: What are stars?
+A: Stars are huge balls of hot gas. They make their own light.
+
+Q: What is water made of?
+A: Water is made of hydrogen and oxygen. It is needed by all living things.
+
+Q: What is ice?
+A: Ice is water that has become solid because it is very cold.
+
+Q: What is steam?
+A: Steam is water in the form of a gas. It forms when water gets very hot.
+
+Q: Why do plants need water?
+A: Plants need water to grow and to make food from sunlight.
+
+Q: What do roots do?
+A: Roots hold a plant in the ground and take in water and minerals.
+
+Q: Why are leaves green?
+A: Leaves are green because they contain chlorophyll, which helps them catch light from the sun.
+
+Q: What do bees do?
+A: Bees collect nectar from flowers and make honey. They also help flowers make seeds.
+
+Q: How do bees make honey?
+A: Bees make honey from the nectar they collect from flowers.
+
+Q: Why does it rain?
+A: Water rises into the sky as vapor, forms clouds, and falls back to Earth as rain.
+
+Q: What is snow?
+A: Snow is frozen water that falls from clouds as soft white flakes.
+
+Q: What is wind?
+A: Wind is air that moves from one place to another.
+
+Q: What are clouds?
+A: Clouds are made of tiny drops of water or tiny pieces of ice floating in the sky.
+
+Q: What are the four seasons?
+A: The four seasons are spring, summer, autumn, and winter.
+
+Q: Why do we have day and night?
+A: Earth turns around once each day. The side facing the sun has day, and the other side has night.
+
+Q: How many days are in a week?
+A: There are seven days in a week.
+
+Q: How many months are in a year?
+A: There are twelve months in a year.
+
+Q: How many minutes are in an hour?
+A: There are sixty minutes in an hour.
+
+Q: What are the primary colors?
+A: The primary colors of paint are red, blue, and yellow.
+
+Q: What color do blue and yellow make?
+A: Blue and yellow make green.
+
+Q: What color do red and blue make?
+A: Red and blue make purple.
+
+Q: What color do red and yellow make?
+A: Red and yellow make orange.
+
+Q: What is two plus two?
+A: Two plus two is four.
+
+Q: What is three plus three?
+A: Three plus three is six.
+
+Q: What is five plus five?
+A: Five plus five is ten.
+
+Q: What is ten minus four?
+A: Ten minus four is six.
+
+Q: What is three times three?
+A: Three times three is nine.
+
+Q: What is four times four?
+A: Four times four is sixteen.
+
+Q: What is half of ten?
+A: Half of ten is five.
+
+Q: How many letters are in the English alphabet?
+A: There are twenty-six letters in the English alphabet.
+
+Q: What are the vowels?
+A: The vowels are a, e, i, o, and u.
+
+Q: What is a library?
+A: A library is a place where people can read and borrow books.
+
+Q: What is a book?
+A: A book is a set of pages with words or pictures that people read.
+
+Q: What is a computer?
+A: A computer is a machine that stores information and follows instructions.
+
+Q: What is an algorithm?
+A: An algorithm is a clear list of steps for solving a problem.
+
+Q: What is code?
+A: Code is a set of instructions written in a language that a computer can follow.
+
+Q: What is a robot?
+A: A robot is a machine that can sense the world and carry out tasks.
+
+Q: What is music?
+A: Music is a pattern of sounds made with voices or instruments.
+
+Q: Why do birds sing?
+A: Birds sing to call to other birds and to mark their home.
+
+Q: Where do fish live?
+A: Fish live in water. They breathe with gills.
+
+Q: What is a dog?
+A: A dog is a friendly animal that many people keep as a pet.
+
+Q: What is a cat?
+A: A cat is a small animal with soft fur and sharp claws. Many people keep cats as pets.
+
+Q: What is friendship?
+A: Friendship is a kind bond between people who care about each other.
+
+Q: Why is kindness important?
+A: Kindness is important because it helps people feel safe and valued.
+
+Q: Why is patience useful?
+A: Patience is useful because hard things take time and careful work.
+
+Q: What should I do when I make a mistake?
+A: When you make a mistake, stop, look at what happened, and try again in a better way.
+
+Q: Why is sleep important?
+A: Sleep helps the body rest and helps the mind remember what it learned.
+
+Q: What is a good breakfast?
+A: A good breakfast can be oats, fruit, eggs, or bread with milk.
+
+Q: Why is exercise good for you?
+A: Exercise makes the heart and muscles stronger and helps the mind feel calm.
+
+Q: What is a question?
+A: A question is a sentence that asks for information.
+
+Q: What is an answer?
+A: An answer is a reply to a question.
+
+Q: What is a small step?
+A: A small step is one simple action that moves you closer to a goal.
+
+Q: What is the best way to learn?
+A: The best way to learn is to practice a little every day and ask questions when you get stuck.
+
+
+The Sun and the Cloud
+
+One morning, a small white cloud floated across the sky. The sun looked down and smiled. "Good morning, little cloud," said the sun. "Good morning, sun," said the cloud. "You are very warm today."
+
+The cloud felt the sun's light on its back. It grew warm and light. It rose higher and higher into the cool blue sky. Soon the cloud was no longer small. It was wide and gray.
+
+"I feel heavy," said the cloud. "What should I do?" The sun smiled again. "Let the rain fall," said the sun. "The plants below are waiting for you."
+
+The cloud opened wide, and the rain came down. It fell on the hills, the trees, and the dry fields. The plants drank the water and stood up tall. The cloud became small and white again.
+
+"Thank you," said the cloud. "I was heavy, but now I feel light." The sun nodded. "That is how it works," said the sun. "When you share what you hold, you make room for something new."
+
+
+The Little Robot
+
+The little robot lived in a workshop at the top of a hill. Its name was Pip. Pip had two round eyes, a small wheel on each side, and a box of tools on its back. Every day, Pip cleaned the floor and sorted the screws.
+
+One evening, the workshop was quiet. Pip rolled to the window and looked out. The stars were bright, and the moon was thin and gold. The little robot looked at the stars and said, "I want to know what is out there."
+
+Pip found a book on the shelf. The book was called "The Sky at Night." It had pictures of stars, planets, and the moon. Pip read one page, then another. It learned that stars are huge balls of hot gas. It learned that the moon moves around Earth.
+
+The next night, Pip went outside with a small lamp. It looked up and tried to count the stars. "One, two, three," said Pip. Then it saw a bright star that did not twinkle. "You are not a star," said Pip. "You are a planet."
+
+A kind neighbor named Mira came up the hill. "What are you doing, Pip?" she asked. "I am learning about the sky," said Pip. Mira smiled. "A small book and a clear night can teach a lot," she said.
+
+From that night on, Pip read for a little while every evening. It did not learn everything at once. It learned one new thing at a time. When it made a mistake, it wrote the answer in a note and tried again.
+
+One day, Pip put a small paper star on the workshop wall. Under it, Pip wrote: "A question is the first step to knowing." The workshop felt a little bigger now, because Pip had found a new way to explore.
+
+The little robot looked at the stars and said, "Tomorrow, I will learn one more thing."
+
+
+Mira and the Seed
+
+Mira found a small brown seed on the path. It was round and hard, no bigger than her thumb. She put it in her pocket and took it home.
+
+Mira filled a cup with dark soil. She pressed the seed into the soil and gave it a little water. Then she put the cup on the window sill, where the morning sun could reach it.
+
+The first day, nothing happened. The second day, nothing happened. Mira felt sad. "Maybe the seed is broken," she said.
+
+Her father sat beside her. "A seed is not broken," he said. "It is working in the dark. It sends out a root first. The root drinks water and holds the plant in place. Then a small green shoot comes up to find the light."
+
+Mira waited. She gave the cup a little water each morning. She did not give it too much, because roots need air too. She kept the soil soft and warm.
+
+On the fifth day, Mira saw a thin green line push out of the soil. It was bent like a small hook. By the next morning, it stood straight. Two tiny leaves opened toward the sun.
+
+"You did it," said her father. Mira shook her head. "No," she said. "We waited, and the seed did the rest."
+
+The plant grew taller each week. Mira tied it to a thin stick so it would not fall. She wrote the date on a card and put it beside the cup. The card said: "Patience is a kind of work."
+
+
+The Fox and the Lantern
+
+A fox walked through the woods on a cold night. The path was dark, and the wind moved the branches. The fox had good eyes, but even a fox can lose a path in the dark.
+
+At the edge of a stream, the fox saw a small yellow light. It was a lantern hanging from a post. Beside it sat an old owl. "Good evening," said the owl. "Are you lost?"
+
+"I am not lost," said the fox. "I only want to find the bridge." The owl pointed with one wing. "Follow the stream until you hear the water run fast. The bridge is there."
+
+"Thank you," said the fox. Then it looked at the lantern. "Why do you keep a light here?" The owl blinked slowly. "Because the woods are dark," said the owl. "A small light helps more than one traveler."
+
+The fox walked on. Before long, it heard the stream run fast. The bridge was just where the owl said. The fox crossed the bridge and went home.
+
+The next night, the fox came back with a small candle. It put the candle in a glass jar and hung the jar beside the old lantern. Now there were two lights by the stream.
+
+The owl smiled. "Two lights are better than one," it said. The fox nodded. "A small light is easy to share," said the fox. "And a path is easier when someone else can see it too."
+
+
+The Library at the End of the Street
+
+At the end of Maple Street, there is a library with a red door. When you open the door, you smell paper, dust, and a little coffee. The room is quiet, but it is not empty.
+
+The shelves are tall. On the shelves are books about birds, boats, bread, stars, and faraway places. A book does not speak, but it waits. It waits for a reader to open it and ask a question.
+
+A boy named Sam came to the library on a rainy day. He did not know what to read. The librarian gave him three books. One was about the moon. One was about bees. One was about a little robot who wanted to see the stars.
+
+Sam sat by the window and read the first page. Then he read the second page. The rain tapped on the glass, and the room stayed warm. An hour passed, but Sam did not notice.
+
+When Sam closed the book, he knew something new. He knew that bees make honey from nectar. He knew that the moon moves around Earth. He knew that a small robot can learn one new thing at a time.
+
+Sam came back the next week. He came back the week after that. Reading was not a race. It was a walk down a long street, one step and one page at a time.
+
+
+A Morning in the Kitchen
+
+The kettle sang on the stove. Amal poured hot water into a cup and watched the steam rise. The window was cool, and the steam made a soft gray cloud on the glass.
+
+Outside, a cat walked along the garden wall. It stopped, looked at a bird, and sat down in the sun. The bird did not fly away. It was busy singing.
+
+Amal cut an apple into thin slices. She put bread in the toaster and opened a jar of jam. The kitchen smelled warm and sweet.
+
+Her brother came in and yawned. "Good morning," he said. "Good morning," said Amal. "The bread will be ready soon. Please put two plates on the table."
+
+They ate breakfast together. They talked about the day. Amal had a math lesson, and her brother had a music lesson. They both had a lot to learn, and they both felt ready to start.
+
+After breakfast, Amal washed the cups. Her brother dried them. Then they walked out the door and down the street. The morning was bright, and the air was cool. It was a good day to begin.
+
+
+How Rain Falls
+
+Rain begins with water in rivers, lakes, and the sea. The sun heats the water. Some of the water turns into vapor and rises into the air.
+
+High in the sky, the air is colder. The vapor cools and forms tiny drops of water. Many tiny drops gather around bits of dust. Together they make a cloud.
+
+Inside a cloud, the tiny drops bump into each other. They join and become larger. When a drop is heavy enough, it falls from the cloud as rain.
+
+Rain falls on the land and runs into streams. The streams flow back to rivers, lakes, and the sea. Then the sun heats the water again. The water moves in a circle, and the circle never ends.
+
+Rain is important for plants, animals, and people. It gives plants the water they need to grow. It fills the rivers that carry boats and fish. It cleans the dust from the air.
+
+When the rain stops, the sun may come out. A rainbow can appear when sunlight passes through drops of water in the air. A rainbow is a sign that the storm is passing and the light has returned.
+
+
+The Old Clock
+
+In the hall of the train station stood a tall clock. It had a round face, thin black hands, and a brass key. Every hour, the clock went tick, then tock. Every hour, people looked up at it.
+
+One day, the clock stopped. The hands stood still at ten past three. The station felt strange and quiet. No one knew when the next train would come.
+
+An old woman named Rosa came to the station with a small bag of tools. She opened the back of the clock and looked inside. There were many wheels and springs, all gray with dust. She cleaned each wheel with a soft cloth. She put a little oil on the springs.
+
+"There," said Rosa. "A clock does not need much. It needs clean parts and a gentle hand." She turned the brass key. The hands began to move. Tick, tock, tick, tock.
+
+The people smiled and checked their watches. The next train came on time. The station was loud and busy again.
+
+Rosa closed her bag. "Big things are made of small parts," she said. "If one small part stops, the whole thing waits. So we take care of each small part."
+
+
+A Note About Language Models
+
+A language model reads a sequence of tokens and guesses what token comes next. It does not see the world. It only sees numbers that stand for tokens.
+
+During training, the model makes a guess. The guess is compared with the real next token, and the loss is measured. Then the model changes its weights a little to make the next guess better.
+
+Prim is a small decoder-only transformer. It uses token embeddings and positional embeddings. It uses causal self-attention, which means each token can look at earlier tokens but not at later tokens. It uses an MLP and layer normalization. It has residual connections that let information move around each block.
+
+Prim is not a person. It is not a search engine, and it is not a chat bot like ChatGPT. It has only a small corpus and a small number of weights. It can repeat patterns from its corpus, but it cannot reason about new ideas. When Prim gives a strange answer, that is not a bug in your question. It is a sign of the model's small size.
+
+The best way to use Prim is to keep the prompt close to the corpus. Ask a short question in the style of the examples, or give the first line of a simple story. Then try different temperatures and top-k values. Small changes can make the output safer or more surprising.
+
+A note about errors, doubt, and patience
+
+It is normal to make a mistake. A mistake is not the end of the work. It is a clue that shows where to look next.
+
+When a plan fails, take a breath. Read the problem again. Split it into small parts. Ask a clear question. Then try one small step and see what happens.
+
+Patience is not doing nothing. Patience is doing the next small thing with care, even when the result is not ready yet.
+
+A kind word can help a person do hard work. A clear question can save an hour. A small step can start a long journey. Keep going, and let each day teach you something new.
+
+
+More questions and answers
+
+Q: What is an array?
+A: An array is an ordered group of numbers or values. NumPy makes it easy to work with arrays.
+
+Q: What is a byte-level tokenizer?
+A: A byte-level tokenizer breaks text into bytes and then joins common pairs of bytes into tokens.
+
+Q: What is dropout?
+A: Dropout is a training trick. It randomly hides some numbers for a moment so the model does not depend too much on any one path.
+
+Q: What is overfitting?
+A: Overfitting happens when a model memorizes its training text but does poorly on new text.
+
+Q: What is the sea?
+A: The sea is a large body of salt water. Many plants and animals live in it.
+
+Q: What is a river?
+A: A river is a long stream of fresh water that flows toward a lake or the sea.
+
+Q: What is a mountain?
+A: A mountain is a very high piece of land with steep sides and often a cold top.
+
+Q: What is a forest?
+A: A forest is a large area covered with many trees and the plants and animals that live among them.
+
+Q: What is a desert?
+A: A desert is a dry place that gets very little rain.
+
+Q: What is a map?
+A: A map is a drawing that shows where places are and how to get from one place to another.
+
+Q: What is gravity?
+A: Gravity is the force that pulls things toward each other. It keeps us on the ground and keeps the moon near Earth.
+
+Q: What is light?
+A: Light is a form of energy that lets us see. It comes from the sun, from fire, and from lamps.
+
+Q: What is sound?
+A: Sound is a wave that moves through air, water, or solid things and can be heard by an ear.
+
+Q: What is a seed?
+A: A seed is a small part of a plant that can grow into a new plant when it has water, air, and warmth.
+
+Q: How do plants make food?
+A: Plants use light from the sun, water from the soil, and air to make their own food.
+
+Q: Why do stars twinkle?
+A: Stars twinkle because moving air in the sky bends their light before it reaches our eyes.
+
+Q: What is bread made of?
+A: Bread is usually made of flour, water, salt, and yeast.
+
+Q: What is a farmer?
+A: A farmer is a person who grows crops and cares for animals.
+
+Q: What is a city?
+A: A city is a large town where many people live and work.
+
+Q: What is a bridge?
+A: A bridge is a structure that carries a road or path over water, a valley, or another road.
+
+Q: What is a train?
+A: A train is a line of connected cars that runs on rails and carries people or goods.
+
+Q: What is courage?
+A: Courage is the strength to do the right thing even when you feel afraid.
+
+Q: What is hope?
+A: Hope is the belief that things can get better if we keep trying.
+
+Q: What is a plan?
+A: A plan is a set of steps that helps you reach a goal.
+
+Q: What is a habit?
+A: A habit is something you do again and again until it becomes easy.
+
+Q: What is practice?
+A: Practice is doing something many times so that you get better at it.
+
+Q: What is a goal?
+A: A goal is something you want to reach or finish.
+
+Q: What is a story?
+A: A story is a telling of events with people, places, and actions.
+
+Q: Why do we read?
+A: We read to learn new things, to enjoy a good story, and to understand other people.
+
+Q: What is a friend?
+A: A friend is a person who cares about you and who you can trust.
+
+
+Willow and the Paper Boat
+
+Willow liked to fold paper. She folded a square into a triangle, then folded it again. With a few careful turns, she made a small paper boat.
+
+She took the boat to the stream behind her house. The water was clear and quick. Willow set the boat on the surface and let it go.
+
+The boat turned once, then caught the current. It floated past a smooth gray stone and under a low branch. Willow ran along the bank to keep it in sight.
+
+A gust of wind pushed the boat toward the roots of an old tree. Willow thought it would stop there. But the boat rolled gently around the root and came out on the other side.
+
+"You are small," said Willow, "but you keep going." She followed the boat until the stream grew wide and slow. Then the boat turned in a circle and rested near the shore.
+
+Willow picked it up. The paper was soft and wet, but it was still a boat. She set it on a warm rock to dry.
+
+The next day, she made a second boat. This time she wrote a word on the sail: "Try." Then she put the boat back on the water and watched it go.
+
+
+Tomas Builds a Bridge
+
+Tomas wanted to cross the ditch at the end of the field. The ditch was wide, and the bottom was muddy. He could jump across, but his little sister could not.
+
+Tomas found three strong boards behind the shed. He laid one board across the ditch. It was too short. He laid two boards side by side. They were still too short.
+
+He sat down and thought. Then he found two flat stones and placed one on each side of the ditch. He rested the boards on the stones. Now the bridge was long enough.
+
+Tomas tested the bridge with one foot, then with both feet. It held. He walked across and back. It held again.
+
+His sister came to the ditch. She looked at the bridge and smiled. "Did you build this?" she asked. "I built it with you in mind," said Tomas.
+
+She crossed the bridge slowly, one hand on Tomas's arm. On the other side, she turned around and jumped for joy.
+
+Tomas did not build the biggest bridge in the world. He built a small bridge for one person who needed it. That was enough.
+
+
+The Kite and the Wind
+
+A red kite waited in a closet all winter. It had a thin wooden frame, a long tail, and a painted eye. The kite wanted to fly, but the door was closed.
+
+In March, a girl named Lena opened the closet. She carried the kite to the hill above the town. The wind was soft. It moved the grass and touched the kite's tail.
+
+Lena let out the string and ran. The kite lifted a little, then fell. She tried again. The kite rose higher, turned, and fell back to the grass.
+
+"The wind is not strong enough," said Lena. An old man on a bench heard her. "Wait a minute," he said. "Wind comes in waves, like water."
+
+Lena watched the grass. She saw the blades bend and then stand still. She waited for the next wave. When it came, she pulled the string and the kite jumped into the air.
+
+The kite climbed above the hill. Its tail danced, and its painted eye looked down at the town. Lena laughed and held the string tight.
+
+"You were right," she told the old man. He smiled. "A kite does not fight the wind," he said. "It learns to use it."
+
+
+A Loaf of Bread
+
+When the first light touched the kitchen window, the baker was already awake. Her name was Ines. She tied her apron and washed her hands.
+
+Ines poured flour into a wide bowl. She added water, salt, and a small piece of yeast. She mixed the dough with her hands until it was soft and smooth.
+
+She covered the bowl with a cloth and set it near the warm stove. "Now we wait," she told the dough. The dough rested and slowly grew. It puffed up and filled the bowl.
+
+Ines pressed the dough down and shaped it into a round loaf. She set it in the oven. Soon the kitchen smelled warm and golden.
+
+When the bread was ready, Ines put the loaf on a wooden board. She cut one thick slice and spread it with butter. The crust was crisp and the inside was soft.
+
+A neighbor knocked at the door. "The smell woke me," he said. Ines laughed and gave him a slice. "Bread is better when it is shared," she said.
+
+Every morning, Ines made bread in the same slow way. She did not hurry the dough. She knew that good things need time, warmth, and a patient hand.
+
+
+The Night Train
+
+The night train left the station at ten o'clock. It carried a teacher, a soldier, a boy with a violin, and a woman with a basket of oranges.
+
+The boy sat by the window. He had never been on a train at night. He watched the dark fields slide past and the small lights of farms blink in the distance.
+
+The woman opened her basket. "Would you like an orange?" she asked. The boy nodded. The orange was sweet and cool, and it made the dark ride feel a little brighter.
+
+"Where are you going?" asked the woman. "I am going to play my violin for my grandmother," said the boy. "She lives in the north. She is not well."
+
+The woman smiled. "Play something now," she said. "A train likes music." The boy opened the case and raised the violin to his shoulder. He played a slow song that his grandmother had taught him.
+
+The people in the carriage grew quiet. The teacher closed her book. The soldier stopped watching the door. The train wheels kept their steady sound beneath the song.
+
+When the boy finished, the woman clapped softly. "Your grandmother will be proud," she said. The boy looked out the window again. The sky was turning gray, and the first small town was coming into view.
+
+
+
+The Painter and the Sea
+
+For many years, a painter named Dara lived far from the sea. She painted gardens, houses, and quiet streets. She was happy with her work, but she often dreamed of blue water.
+
+At last, Dara took a train to a small town by the coast. She carried a box of paints and a clean white canvas. When she reached the top of the hill, she saw the sea for the first time.
+
+It was not one blue. It was dark blue near the horizon, green near the rocks, and silver where the sun touched the waves. Dara stood still for a long time.
+
+She set up her canvas on the sand. She painted the sky first, then the line where the sky meets the water. She worked slowly and looked often. Every wave was a little different from the one before.
+
+A boy came to watch. "You cannot paint all the waves," he said. "There are too many." Dara smiled. "I do not need all of them," she said. "I only need to show how the sea feels."
+
+She painted a single white wave breaking on a dark rock. She painted light on the water and a small boat far away. When the sun went down, she put down her brush.
+
+The boy looked at the painting. "I can almost hear it," he said. Dara nodded. "Then it is finished," she said.
+"""
